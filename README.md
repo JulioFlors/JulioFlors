@@ -31,7 +31,7 @@ const julioFlores = {
     },
   },
   links: {
-    x: "https://x.com/Julio_Flors",
+    email: "noesjulio@gmail.com",
     sparrow: "https://sisparrow.com",
     pristinoplant: "https://pristinoplant.com",
   },
